@@ -6,10 +6,10 @@
 
 | Câu | H0 | H1 | α | Một phía hay hai phía |
 |---|---|---|---|---|
-| PSI tháng t | … | … | … | … |
-| Đặc trưng × tháng | … | … | … | … |
-| Tỷ lệ duyệt theo thời gian | … | … | … | … |
-| DI giới tính tháng t | … | … | … | … |
+| PSI tháng t | Phân phối đầu vào tháng t giống tập kiểm định cố định | Ít nhất một trong bốn đặc trưng đổi phân phối | 0,01 mỗi tháng. Dùng phân vị 99% của PSI lớn nhất trong bốn đặc trưng qua bootstrap | Một phía: PSI lớn bất thường |
+| Đặc trưng × tháng | Tỷ trọng ở từng khoảng giống tập kiểm định | Ít nhất một tỷ trọng khác | 0,05 khi chưa hiệu chỉnh; Bonferroni 0,05/24; Benjamini–Hochberg với FDR 5% | Không đặt trước chiều lệch; χ² lấy đuôi trên |
+| Tỷ lệ duyệt theo thời gian | Xác suất mô hình đề xuất duyệt không đổi so với nền T1–T2 | Xác suất đề xuất duyệt tăng hoặc giảm so với nền | Không đặt α chung cho cả chuỗi. CUSUM dùng k = 0,5 và h = 5; ARL₀ khoảng 465 quan sát mỗi phía theo thiết kế của lab | Hai phía: theo dõi cả tăng và giảm |
+| DI giới tính tháng t | So với ngưỡng: DI = 0,80. Tính cỡ mẫu: DI = 0,91 | So với ngưỡng: DI ≠ 0,80. Tính cỡ mẫu: DI < 0,91, xét trường hợp DI thật = 0,80 | α = 0,05. Khoảng tin cậy bootstrap phân tầng 95% khi so ngưỡng; lực 80% khi tính cỡ mẫu | Hai phía khi so ngưỡng; một phía giảm khi tính cỡ mẫu |
 
 ## 1 · PSI dưới H0
 
