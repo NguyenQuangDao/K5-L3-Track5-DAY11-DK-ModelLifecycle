@@ -1,17 +1,18 @@
 # TEAM · Track 5 · Day 11
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo ma trận kiểm soát của chúng tôi**
+- **Tên nhóm:** Để tên nhóm theo fork `K5-L3-Track5-DAY11-TenNhom-ModelLifecycle`
+- **Lớp:** K5-L3-Track5
+- **Nhóm đọc chéo ma trận kiểm soát của chúng tôi:** Theo phân công dưới đây
 
 ## Thành viên
 
 Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi phần việc ở Lab 11 và capstone vào cột Phân công.
 
-| STT | Tên GitHub | Họ và tên | MSSV | Phân công |
-|---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| STT | Tên GitHub | Họ và tên | MSSV | Vai chính | Phân công |
+|---:|---|---|---|---|---|
+| 1 | `Nguyenvantung04` | Nguyễn Văn Tùng | `2A202603471` | Phụ trách kỹ thuật Lab và dữ liệu đầu ra | Chạy huấn luyện/đăng ký; chạy giám sát và áp ngưỡng; kiểm tra mọi số trong `ket-qua/`; chuẩn bị mục 1 và mục 2 của báo cáo vòng đời |
+| 2 | `NguyenMinhNhan-uscalurn` | Nguyễn Minh Nhân | `2A202603723` | Phân tích rủi ro, ngưỡng và điều tra | Chịu trách nhiệm chu trình 1–3, điều tra tháng 6, giám sát con người, mục 3–5 của báo cáo và Phần B kiểm định giả thuyết |
+| 3 | `NguyenQuangDao` | Nguyễn Quang Đạo | `2A202603614` | **Nhóm trưởng; điều phối và capstone** | Tổ chức phân công, đối chiếu rubric, làm chu trình tái hiện, capstone ma trận kiểm soát và Charter, kiểm tra cổng/người duyệt, tổng hợp cuối và chạy `labkit` |
 
 ## Vai trong ba chu trình và Lab 11
 
@@ -19,10 +20,32 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Cổng và bằng chứng | | | |
-| Chu trình 2 · Tái hiện quyết định | | | |
-| Chu trình 3 · Ngưỡng | | | |
-| Lab 11 | | | |
+| Chu trình 1 · Cổng và bằng chứng | Nguyễn Minh Nhân | Nguyễn Quang Đạo | Nguyễn Văn Tùng |
+| Chu trình 2 · Tái hiện quyết định | Nguyễn Quang Đạo | Nguyễn Văn Tùng | Nguyễn Minh Nhân |
+| Chu trình 3 · Ngưỡng | Nguyễn Văn Tùng | Nguyễn Minh Nhân | Nguyễn Quang Đạo |
+| Lab 11 · Bước 1–3 | Nguyễn Văn Tùng | Nguyễn Minh Nhân | Nguyễn Quang Đạo |
+| Lab 11 · Bước 4–6 | Nguyễn Minh Nhân | Nguyễn Quang Đạo | Nguyễn Văn Tùng |
+| Capstone | Nguyễn Quang Đạo | Nguyễn Văn Tùng | Nguyễn Minh Nhân |
+| Phần B · Kiểm định giả thuyết | Nguyễn Minh Nhân | Nguyễn Quang Đạo | Nguyễn Văn Tùng |
+
+## Phân công song song theo đầu ra
+
+| Luồng | Người làm chính | Đầu ra/tiến độ | Điều kiện hoàn thành |
+|---|---|---|---|
+| A · Cổng và sổ đăng ký | Nguyễn Văn Tùng | `ngay-11/cong-phe-duyet.csv`; `ket-qua/so-mo-hinh.json`; mục 1 báo cáo | Chạy `kiem_cong.py`; 2.0 ở `VAN_HANH`; còn lịch sử lần bị từ chối; mã băm khớp |
+| B · Tái hiện và ngưỡng | Nguyễn Minh Nhân | `ngay-11/tai-hien.csv`; `ngay-11/nguong.csv`; mục 3–5 báo cáo | Chạy `kiem_tai_hien.py`, `kiem_nguong.py`; ngưỡng bắt tháng 4 và tháng 6; có người dừng có quyền |
+| C · Giám sát và điều tra | Nguyễn Văn Tùng + Nguyễn Minh Nhân | `ket-qua/theo-doi.*`, `canh-bao.md`, `nhat-ky-giam-sat.csv`, kết quả tháng 6 | Mức sáu tháng khớp ngưỡng; có hành động dừng và người quyết; điều tra ngưỡng/thay đổi tháng 6 |
+| D · Capstone | Nguyễn Quang Đạo | `ma-tran-kiem-soat.csv`; mục “Vòng đời mô hình” trong Charter | Đủ 8 kiểm soát; chủ là chức danh nghiệp vụ/tuyến 2; không có một người giữ mọi chủ kiểm soát |
+| E · Phần B và điểm thưởng | Nguyễn Minh Nhân | `ket-qua/phan-b-*.md`; `tra-loi.md`; báo cáo nhà cung cấp; phần C nếu chạy | Commit mục 0 trước kết quả; `kiem_dinh.py tat-ca` khớp; `labkit --phan-b` và phần C đã tự kiểm |
+| F · Tổng hợp và nộp | Nguyễn Quang Đạo | `lab-11.md`; kiểm tra fork/nhánh; thư mục `ket-qua/` | Chạy `labkit`, `labkit --capstone`; sửa toàn bộ lỗi `✗`; đẩy đủ file và kết quả lên `main` |
+
+## Quy tắc giao bàn giao
+
+- Không sửa `du-lieu/` và `scripts/`.
+- Mỗi luồng độc lập làm trên các file của mình trước, không ghi đè file người khác.
+- Người tạo số ghi nguồn file/kết quả; Nguyễn Quang Đạo xác nhận số trước khi đưa vào báo cáo.
+- Nguyễn Minh Nhân rà rubric Phần A/Phần B; Nguyễn Văn Tùng rà tính nhất quán lệnh–kết quả; Nguyễn Quang Đạo chốt bản nộp.
+- Nếu một luồng bị chặn: gắn lỗi cụ thể trong file bàn giao và chuyển cho nhóm trưởng điều phối, không sửa dữ liệu hay script để che lỗi.
 
 ## INDIVIDUAL
 
