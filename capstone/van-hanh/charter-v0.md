@@ -118,7 +118,11 @@
 
 ## Vòng đời mô hình
 
-Điền ở Ngày 11.
+- **Cổng cấp 3:** G1 do Trưởng phòng Rủi ro AI thách thức; G2 do Chủ dữ liệu duyệt và DPO đồng duyệt DPIA; G3 do Nhóm Kiểm định mô hình ký độc lập; G4 do Ủy ban Quản trị AI duyệt triển khai; G5 do Rủi ro AI rà soát cùng Ủy ban. Bằng chứng, công cụ và tần suất được ghi tại [ma trận kiểm soát](../khung-ai/ma-tran-kiem-soat.csv).
+- **Hồ sơ và quyền truy cập:** Nhóm phát triển ghi sổ đăng ký, mã băm, nhật ký quyết định và thay đổi; Phòng Rủi ro AI soát định kỳ. Lưu tối thiểu 5 năm theo chính sách nội bộ, phân quyền cho Chủ hệ thống, Rủi ro AI, Kiểm định và Kiểm toán nội bộ; Pháp chế xác nhận nếu nghĩa vụ áp dụng yêu cầu lâu hơn.
+- **Giám sát:** PSI đầu vào cảnh báo >0.10, dừng >0.25; tỷ lệ khớp cảnh báo <0.62, dừng <0.58; DI giới tính cảnh báo <0.85, dừng <0.80; độ lệch tỷ lệ duyệt cảnh báo >0.08, dừng >0.10. Cảnh báo gửi Chủ hệ thống và Rủi ro AI; Chủ hệ thống có quyền dừng ngay, Rủi ro AI có quyền yêu cầu tạm dừng, Ủy ban quyết định vận hành lại.
+- **Con người:** Nhân viên tuyển dụng xem từng đề xuất, được đảo quyết định và ghi lý do; Chủ hệ thống phải dừng trong 1 giờ khi chạm ngưỡng dừng, đồng thời báo Rủi ro AI và Ủy ban.
+- **Thay đổi và kết thúc:** Mọi đổi mô hình, ngưỡng, pipeline hoặc dữ liệu nguồn phải được ghi nhật ký và qua lại G2–G4 trước vận hành; thay đổi lớn do Ủy ban duyệt. Chỉ huấn luyện lại khi nguyên nhân đã rõ và có nhãn hợp lệ, sau đó kiểm định độc lập; ngừng dùng nếu mục đích hoặc quyền dùng dữ liệu không còn, hay không thể khắc phục vi phạm ngưỡng an toàn.
 
 > Thay dòng "Điền ở Ngày 11." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
 >
