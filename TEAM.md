@@ -51,10 +51,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @NguyenQuangDao
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thành chu trình tái hiện V1–V8; tích hợp 8 kiểm soát vào ma trận và mục Vòng đời mô hình trong Charter; viết phần giám sát con người, đề xuất cho Ủy ban và đối chiếu ca thật trong báo cáo; phân tích B5 và bàn giao các đoạn lỗi cho Nhân; kiểm tra lại các checker và trạng thái nộp.
+- Điều học được: Muốn giải thích một quyết định cũ cần lưu đúng phiên bản mô hình, đầu vào, code đặc trưng, ngưỡng được duyệt và người ra quyết định. Tỷ lệ khớp với nhân viên chỉ là chỉ báo, không thay thế nhãn kết quả độc lập để xác nhận mô hình đúng.
 
 ### @Nguyenvantung04
 
