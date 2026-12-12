@@ -55,3 +55,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm:
 - Điều học được:
+
+### @Nguyenvantung04
+
+- Việc đã làm: Hoàn thiện cổng phê duyệt (`ngay-11/cong-phe-duyet.csv`), huấn luyện và đăng ký `DriverFast 2.0` (`ket-qua/so-mo-hinh.json`, thử cổng từ chối `NHOM_PT`), thiết lập ngưỡng và chạy giám sát 6 tháng (`nguong.csv`, `nhat-ky-giam-sat.csv`), chạy điều tra tháng 5–6 (`tai_hien.py`), điền mục 1–3 báo cáo vòng đời và `ngay-11/lab-11.md`.
+- Điều học được: Sổ đăng ký mô hình kèm mã băm và nhật ký thay đổi giúp tách bạch nhanh giữa trôi dữ liệu đầu vào (`TD-03` ở T4) và thay đổi cấu hình không qua duyệt (`0.58` ở T6), tránh huấn luyện lại sai hướng.
