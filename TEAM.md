@@ -1,6 +1,6 @@
 # TEAM · Track 5 · Day 11
 
-- **Tên nhóm:** Để tên nhóm theo fork `K5-L3-Track5-DAY11-TenNhom-ModelLifecycle`
+- **Tên nhóm:** DK
 - **Lớp:** K5-L3-Track5
 - **Nhóm đọc chéo ma trận kiểm soát của chúng tôi:** Theo phân công dưới đây
 
